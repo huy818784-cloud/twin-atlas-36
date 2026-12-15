@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Atlas — 36 Worlds · 540 Differences · 88 Objects · 108 Stars</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #101736; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center;
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  #wrap { position: relative; }
+  canvas { display: block; border-radius: 14px; box-shadow: 0 24px 70px rgba(0,0,0,.55);
+           cursor: crosshair; touch-action: manipulation; background: #1b2450; }
+  #autotest-output { position: absolute; left: 8px; top: 8px; max-width: 92%;
+    background: rgba(8,14,34,.92); color: #b8ffd8; font: 13px/1.5 ui-monospace, monospace;
+    padding: 12px 16px; border-radius: 10px; white-space: pre-wrap; display: none; z-index: 5; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800" aria-label="Twin Atlas spot the difference game"></canvas>
+  <div id="autotest-output" role="status"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
